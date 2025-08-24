@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Auth - MindEase{% endblock %}
+
+{% block content %}
+<div id="auth-section" class="flex items-center justify-center p-4 sm:p-6 min-h-screen">
+  <div class="bg-white p-4 sm:p-6 md:p-8 rounded-xl shadow-md w-full max-w-md sm:max-w-lg md:max-w-3xl mx-4">
+    {% if messages %}
+      <div class="items-center justify-center mb-4 space-y-2 error-messages">
+        {% if messages %}
+          <h2 class="text-lg sm:text-xl font-semibold text-red-600">Errors</h2>
+        {% endif %}
+        {% for message in messages %}
+          <div class="p-2 rounded bg-red-100 text-red-800">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <div class="flex flex-col lg:flex-row lg:gap-8">
+      <div class="lg:w-1/2 flex items-center justify-center mb-6 lg:mb-0">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5fee624a-99a7-440c-8f93-c7ae88296e30.png"
+             alt="MindEase logo" class="w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 object-contain">
+      </div>
+
+      <div class="lg:w-1/2">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-cyan-800 text-center lg:text-left">Welcome to MindEase</h2>
+
+        <!-- Login Form -->
+        <form id="login-form" method="POST" action="{% url 'auth' %}" class="space-y-4">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="login">
+          <input type="email" name="email" placeholder="Email" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <input type="password" name="password" placeholder="Password" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <button type="submit" class="w-full bg-cyan-600 text-white p-3 rounded-lg text-sm sm:text-base font-medium hover:bg-cyan-700 transition-colors">Login</button>
+          <p class="text-center text-sm mt-4">
+            Don't have an account?
+          <a href="#" id="show-signup" class="text-cyan-600 font-medium hover:underline">Sign Up</a>
+        </p>
+        </form>
+
+
+
+        <!-- Signup Form -->
+        <form id="signup-form" method="POST" action="{% url 'auth' %}" class="hidden space-y-4 mt-6">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="signup">
+          <input type="text" name="full_name" placeholder="Full Name" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <input type="email" name="email" placeholder="Email" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <select name="user_type" class="w-full p-3 border rounded-lg text-sm sm:text-base">
+            <option value="patient">Patient</option>
+            <option value="doctor">Doctor</option>
+          </select>
+          <input type="text" name="specialization" placeholder="Specialization (doctor only)" class="w-full p-3 border rounded-lg text-sm sm:text-base">
+          <input type="password" name="password" placeholder="Password" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <input type="password" name="re_password" placeholder="Re-enter password" class="w-full p-3 border rounded-lg text-sm sm:text-base" required>
+          <button type="submit" class="w-full bg-cyan-600 text-white p-3 rounded-lg text-sm sm:text-base font-medium hover:bg-cyan-700 transition-colors">Sign Up</button>
+
+          <p class="text-center text-sm mt-4">
+            Already have an account?
+            <a href="#" id="show-login" class="text-cyan-600 font-medium hover:underline">Login</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

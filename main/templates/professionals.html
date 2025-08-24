@@ -1,0 +1,243 @@
+{% load static %}
+
+
+<section id="professionals-section" class="hidden bg-white rounded-xl shadow-md overflow-hidden p-4 mt-6">
+  <h2 class="text-xl font-bold mb-4 text-cyan-700">Connect with Professionals</h2>
+  <p class="text-gray-700 mb-4">Chat live with a licensed therapist or counselor.</p>
+
+
+  <!-- Doctor List Dropdown -->
+  <div id="doctor-list" class="mb-4">
+    <label for="doctor-select" class="block mb-2 text-sm font-medium text-gray-700">Available Doctors</label>
+    <select id="doctor-select" class="w-full border p-2 rounded-lg mb-4">
+      <option value="">Loading...</option>
+    </select>
+  </div>
+
+    
+    <!-- Doctor Profile Section -->
+    <div id="doctor-profile" class="hidden mb-4 flex items-center gap-4">
+      <img id="doctor-avatar" src="{% static 'img/doctor-avatar.svg' %}" alt="Doctor Avatar" class="w-16 h-16 rounded-full">
+      <span id="doctor-name" class="font-semibold text-lg block"></span>
+      <span id="doctor-specialization" class="text-sm text-gray-600"></span>
+
+    </div>
+
+  <!-- Chat Window (Same style as chatbot) -->
+  <div id="doctor-chat-box" class="chat-container p-4 bg-gray-50 rounded-lg mb-4 h-96 overflow-y-auto">
+    <p class="text-gray-400 text-center">Select a doctor to start chatting...</p>
+  </div>
+
+  <!-- Input Area -->
+  <div class="flex gap-2">
+    <input type="text" id="doctor-user-input" class="flex-1 p-2 border rounded-lg" placeholder="Type a message...">
+    <button id="doctor-send-btn" onclick="sendMessage()" class="bg-cyan-600 text-white px-4 py-2 rounded-lg">Send</button>
+  </div>
+
+  <!-- Quick Replies (same as chatbot) -->
+  <div id="doctor-quick-replies" class="flex flex-wrap gap-2 mt-2">
+    <button onclick="sendDoctorQuickReply('I feel anxious')" class="quick-btn">I feel anxious</button>
+    <button onclick="sendDoctorQuickReply('Give me relaxation tips')" class="quick-btn">Relaxation Tips</button>
+    <button onclick="sendDoctorQuickReply('Motivate me')" class="quick-btn">Motivation</button>
+    <button onclick="sendDoctorQuickReply('Help me manage stress')" class="quick-btn">Stress Help</button>
+  </div>
+ 
+  <button onclick="closeSession()" class="mt-4 bg-red-500 text-white px-4 py-2 rounded-lg">End Session</button>
+</section>
+
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    loadDoctors();
+    // DoctorChat.initialize();
+  });
+
+
+
+  async function loadDoctors() {
+    try {
+      const response = await fetch("/api/doctors/");
+      if (!response.ok) throw new Error("Failed to fetch doctors");
+
+      const data = await response.json();
+      const doctorSelect = document.getElementById("doctor-select");
+      const profileSection = document.getElementById("doctor-profile");
+      const doctorsMap = {};
+
+      doctorSelect.innerHTML = '<option value="">-- Select Doctor --</option>';
+      data.doctors.forEach((doc) => {
+        doctorsMap[doc.id] = doc;
+        const option = document.createElement("option");
+        option.value = doc.id;
+        option.textContent = `${doc.username} (${doc.specialization || "General"})`;
+        doctorSelect.appendChild(option);
+      });
+
+      doctorSelect.addEventListener("change", function () {
+        const selectedId = this.value;
+        if (selectedId && doctorsMap[selectedId]) {
+          const doc = doctorsMap[selectedId];
+          document.getElementById("doctor-name").textContent = doc.username;
+          document.getElementById("doctor-specialization").textContent = doc.specialization || "General";
+          document.getElementById("doctor-avatar").src = doc.avatar_url || "{% static 'img/doctor-avatar.svg' %}";
+          profileSection.classList.remove("hidden");
+
+          DoctorChat.setDoctorId(doc.id);
+        } else {
+          profileSection.classList.add("hidden");
+        }
+      });
+    } catch (err) {
+      console.error("Error loading doctors:", err);
+    }
+  }
+
+async function loadChatHistory(doctorId) {
+  try {
+    const response = await fetch(`/api/chat_history/${doctorId}/`);
+    if (!response.ok) throw new Error("Failed to load chat history");
+
+    const data = await response.json();
+    chatBox.innerHTML = "";
+
+    data.history.forEach(msg => {
+      appendMessage(msg.sender, msg.message, msg.timestamp);
+    });
+  } catch (err) {
+    console.error("Error loading chat history:", err);
+    chatBox.innerHTML = `<p class="text-gray-400 text-center">Failed to load history.</p>`;
+  }
+}
+
+
+  const DoctorChat = (() => {
+    const chatBox = document.getElementById("doctor-chat-box");
+    const userInput = document.getElementById("doctor-user-input");
+    const sendBtn = document.getElementById("doctor-send-btn");
+
+    let doctorId = null;
+    let socket = null;
+
+    function initialize() {
+      sendBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        sendMessage();
+      });
+      
+
+      userInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.shiftKey) {
+          e.preventDefault();
+          sendMessage();
+        }
+      });
+    }
+
+    function setDoctorId(id) {
+      doctorId = id;
+      chatBox.innerHTML = `<p class="text-gray-400 text-center">Starting new conversation...</p>`;
+      loadChatHistory(id); 
+      connectWebSocket();
+
+    }
+    
+
+    function connectWebSocket() {
+    if (socket) {
+      socket.close();
+    }
+    const userId = "{{ request.user.id }}";
+    const protocol = window.location.protocol === "https:" ? "wss" : "ws";
+    const wsUrl = `${protocol}://127.0.0.1:8001/ws/doctor_chat/${userId}/${doctorId}/`;
+
+    socket = new WebSocket(wsUrl);
+
+    socket.onopen = () => {
+      chatBox.innerHTML = "";
+    };
+
+    socket.onmessage = (event) => {
+      try {
+        const data = JSON.parse(event.data);
+
+        if (data && data.message?.trim() && data.sender?.trim()) {
+          appendMessage(data.sender, data.message);
+        }
+      } catch (error) {
+        console.error("Error parsing WebSocket message:", error);
+      }
+    };
+
+
+    socket.onclose = () => {
+      console.log("WebSocket closed.");
+    };
+
+    socket.onerror = (error) => {
+      console.error("WebSocket error:", error);
+    };
+  }
+
+    function sendMessage() {
+      const msg = userInput.value.trim();
+      if (!msg || !socket || socket.readyState !== WebSocket.OPEN) return;
+
+      const payload = {
+        message: msg,
+        sender: "user",
+      };
+      appendMessage('user', msg);
+      socket.send(JSON.stringify(payload));
+      userInput.value = "";
+    }
+
+    function appendMessage(sender, text) {
+
+      const msgEl = document.createElement("div");
+      const timeSpan = document.createElement("span");
+      timeSpan.className = "text-xs text-gray-400 ml-2";
+      timeSpan.innerText = ` ${formatTime(new Date())}`;
+
+      if (sender === "user") {
+        msgEl.className = "user-msg p-2 mb-2 text-right";
+        msgEl.textContent = text;
+        msgEl.appendChild(timeSpan);
+      } else {
+        msgEl.className = "bot-msg p-2 mb-2";
+        msgEl.textContent = text;
+        msgEl.appendChild(timeSpan);
+      }
+
+      chatBox.appendChild(msgEl);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function sendQuickReply(text) {
+      userInput.value = text;
+      sendMessage();
+    }
+
+    return {
+      initialize,
+      setDoctorId,
+      sendQuickReply,
+    };
+  })();
+
+  function sendDoctorQuickReply(text) {
+    DoctorChat.sendQuickReply(text);
+  }
+
+  function formatTime(date) {
+    const h = String(date.getHours()).padStart(2, "0");
+    const m = String(date.getMinutes()).padStart(2, "0");
+    return `${h}:${m}`;
+  }
+
+  function closeSession() {
+    // You may implement a "leave room" event or cleanup logic here
+    alert("Session ended.");
+  }
+</script>

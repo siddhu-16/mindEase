@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- App Container -->
+
+{% if user.is_authenticated %}
+  <div id="app-container" class="flex flex-col min-h-screen">
+    {% include "navbar.html" %}
+
+    <main class="max-w-7xl mx-auto py-4 sm:py-6 px-4 sm:px-6 lg:px-8">
+      {% if request.user.profile.user_type == 'doctor' %}
+        {% include "dashboard.html" %}
+        {% include "inbox.html" %}
+      {% else %}
+        {% include "chatbot.html" %}
+        {% include "dashboard.html" %}
+        {% include "resources.html" %}
+        {% include "professionals.html" %}
+      {% endif %}
+    </main>
+
+    {% include "footer.html" %}
+  </div>
+
+  {% if request.user.profile.user_type == 'patient' %}
+    {% include "crisis_modal.html" %}
+  {% endif %}
+{% else %}
+  {% include "auth.html" %}
+{% endif %}
+
+
+{% endblock %}

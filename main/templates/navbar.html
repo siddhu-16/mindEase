@@ -1,0 +1,59 @@
+<nav class="bg-cyan-700 p-4 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center">
+      <h1 class="text-xl sm:text-2xl font-bold">MindEase</h1>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-white hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" id="mobile-menu-button">
+          <span class="sr-only">Open main menu</span>
+          <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Desktop menu -->
+      <div class="hidden md:flex md:items-center md:space-x-4">
+        {% if user.is_authenticated and user.profile.user_type == "doctor" %}
+          <button onclick="showSection('inbox-section')" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">Inbox</button>
+        {% else %}
+          <button onclick="showSection('chat-section')" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">Chat</button>
+          <button onclick="showSection('dashboard-section')" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">Dashboard</button>
+          <button onclick="showSection('professionals-section')" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">Professionals</button>
+        {% endif %}
+
+        {% if user.is_authenticated %}
+          <form method="post" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">
+              Logout
+            </button>
+          </form>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="hidden md:hidden" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        {% if user.is_authenticated and user.profile.user_type == "doctor" %}
+          <button onclick="showSection('inbox-section')" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-cyan-600 transition-colors">Inbox</button>
+        {% else %}
+          <button onclick="showSection('chat-section')" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-cyan-600 transition-colors">Chat</button>
+          <button onclick="showSection('dashboard-section')" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-cyan-600 transition-colors">Dashboard</button>
+          <button onclick="showSection('professionals-section')" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-cyan-600 transition-colors">Professionals</button>
+        {% endif %}
+
+        {% if user.is_authenticated %}
+          <form method="post" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-cyan-600 transition-colors">
+              Logout
+            </button>
+          </form>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</nav>

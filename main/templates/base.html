@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{% block title %}MindEase{% endblock %}</title>
+
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        screens: {
+                            'xs': '475px',
+                            'sm': '640px',
+                            'md': '768px',
+                            'lg': '1024px',
+                            'xl': '1280px',
+                            '2xl': '1536px',
+                        }
+                    }
+                }
+            }
+        </script>
+
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    </head>
+    <body class="bg-gradient-to-r from-cyan-700 via-cyan-500 to-cyan-200 min-h-screen">
+
+        {% block content %}{% endblock %}
+
+        <!-- JS Files -->
+        <script src="{% static 'js/main.js' %}"></script>
+        <script src="{% static 'js/chatbot.js' %}"></script>
+        <script src="{% static 'js/auth.js' %}"></script>
+        <script src="{% static 'js/dashboard.js' %}"></script>
+        <script src="{% static 'js/resources.js' %}"></script>
+        <script src="{% static 'js/professionals.js' %}"></script>
+
+    </body>
+</html>

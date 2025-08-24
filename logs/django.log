@@ -1,0 +1,1116 @@
+INFO 2025-08-24 17:51:01,295 autoreload 17800 6748 Watching for file changes with StatReloader
+INFO 2025-08-24 17:51:08,990 basehttp 17800 1800 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 17:51:09,337 basehttp 17800 1800 "GET /auth/ HTTP/1.1" 200 4678
+INFO 2025-08-24 17:51:09,596 basehttp 17800 1800 "GET /static/css/style.css HTTP/1.1" 304 0
+INFO 2025-08-24 17:51:09,628 basehttp 17800 2528 "GET /static/js/main.js HTTP/1.1" 200 385
+INFO 2025-08-24 17:51:09,636 basehttp 17800 2528 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+INFO 2025-08-24 17:51:09,651 basehttp 17800 2528 "GET /static/js/resources.js HTTP/1.1" 200 42
+INFO 2025-08-24 17:51:09,677 basehttp 17800 2528 "GET /static/js/professionals.js HTTP/1.1" 304 0
+WARNING 2025-08-24 17:51:10,205 log 17800 2528 Not Found: /auth/api/chat
+WARNING 2025-08-24 17:51:10,210 basehttp 17800 2528 "GET /auth/api/chat HTTP/1.1" 404 4874
+ERROR 2025-08-24 17:51:29,586 user_service 17800 23112 Failed to create user mark@gmail.com: no such table: main_profile
+INFO 2025-08-24 17:51:29,589 basehttp 17800 23112 - Broken pipe from ('127.0.0.1', 53046)
+ERROR 2025-08-24 17:51:31,128 user_service 17800 13684 Failed to create user mark@gmail.com: no such table: main_profile
+INFO 2025-08-24 17:51:31,131 basehttp 17800 13684 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 17:51:31,145 basehttp 17800 13684 "GET /auth/ HTTP/1.1" 200 5005
+WARNING 2025-08-24 17:51:31,449 log 17800 13684 Not Found: /auth/api/chat
+WARNING 2025-08-24 17:51:31,449 basehttp 17800 13684 "GET /auth/api/chat HTTP/1.1" 404 4874
+INFO 2025-08-24 17:53:28,753 autoreload 16852 1720 Watching for file changes with StatReloader
+INFO 2025-08-24 17:53:46,369 basehttp 16852 8444 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 17:53:46,402 basehttp 16852 8444 "GET /auth/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 17:53:47,209 log 16852 8444 Not Found: /auth/api/chat
+WARNING 2025-08-24 17:53:47,209 basehttp 16852 8444 "GET /auth/api/chat HTTP/1.1" 404 4874
+INFO 2025-08-24 17:54:10,275 user_service 16852 25164 User mark@gmail.com created successfully with type patient
+INFO 2025-08-24 17:54:10,912 basehttp 16852 25164 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 17:54:11,085 basehttp 16852 25164 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 17:54:11,695 basehttp 16852 1940 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 17:54:11,695 basehttp 16852 20532 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 17:54:11,885 basehttp 16852 25164 "GET /api/chat HTTP/1.1" 200 591
+ERROR 2025-08-24 17:54:13,860 openai_client 16852 25164 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 70, in get_response
+    self.model_instance.generation_config.temperature = temperature
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GenerativeModel' object has no attribute 'generation_config'. Did you mean: '_generation_config'?
+ERROR 2025-08-24 17:54:13,864 openai_client 16852 25164 Failed to get chatbot response: Gemini API request failed: 'GenerativeModel' object has no attribute 'generation_config'
+INFO 2025-08-24 17:54:13,989 basehttp 16852 25164 "POST /api/chat HTTP/1.1" 200 213
+INFO 2025-08-24 17:58:32,124 autoreload 16852 1720 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 17:58:34,446 autoreload 11792 9660 Watching for file changes with StatReloader
+ERROR 2025-08-24 17:58:43,817 openai_client 11792 19924 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 70, in get_response
+    self.model_instance.generation_config.temperature = temperature
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GenerativeModel' object has no attribute 'generation_config'. Did you mean: '_generation_config'?
+ERROR 2025-08-24 17:58:43,825 openai_client 11792 19924 Failed to get chatbot response: Gemini API request failed: 'GenerativeModel' object has no attribute 'generation_config'
+INFO 2025-08-24 17:58:43,869 basehttp 11792 19924 "POST /api/chat HTTP/1.1" 200 213
+INFO 2025-08-24 17:59:02,693 autoreload 11792 9660 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 17:59:04,929 autoreload 21256 11656 Watching for file changes with StatReloader
+ERROR 2025-08-24 17:59:36,886 openai_client 21256 3460 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 70, in get_response
+    self.model_instance._generation_config.temperature = temperature
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'temperature'
+ERROR 2025-08-24 17:59:36,886 openai_client 21256 3460 Failed to get chatbot response: Gemini API request failed: 'dict' object has no attribute 'temperature'
+INFO 2025-08-24 17:59:36,950 basehttp 21256 3460 "POST /api/chat HTTP/1.1" 200 213
+INFO 2025-08-24 18:00:34,276 autoreload 21256 11656 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 18:00:36,356 autoreload 13624 11608 Watching for file changes with StatReloader
+ERROR 2025-08-24 18:00:45,641 openai_client 13624 2844 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 70, in get_response
+    self.model_instance.generation_config.temperature = temperature
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GenerativeModel' object has no attribute 'generation_config'. Did you mean: '_generation_config'?
+ERROR 2025-08-24 18:00:45,641 openai_client 13624 2844 Failed to get chatbot response: Gemini API request failed: 'GenerativeModel' object has no attribute 'generation_config'
+INFO 2025-08-24 18:00:46,372 basehttp 13624 2844 "POST /api/chat HTTP/1.1" 200 213
+INFO 2025-08-24 18:02:21,747 autoreload 9324 16788 Watching for file changes with StatReloader
+INFO 2025-08-24 18:02:32,454 basehttp 9324 16816 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:02:33,152 basehttp 9324 16816 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:02:33,180 basehttp 9324 17968 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:02:33,184 basehttp 9324 16816 "GET /api/dashboard/ HTTP/1.1" 200 254
+ERROR 2025-08-24 18:02:35,395 openai_client 9324 16816 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 70, in get_response
+    self.model_instance.generation_config.temperature = temperature
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GenerativeModel' object has no attribute 'generation_config'. Did you mean: '_generation_config'?
+ERROR 2025-08-24 18:02:35,403 openai_client 9324 16816 Failed to get chatbot response: Gemini API request failed: 'GenerativeModel' object has no attribute 'generation_config'
+INFO 2025-08-24 18:02:35,461 basehttp 9324 16816 "POST /api/chat HTTP/1.1" 200 213
+INFO 2025-08-24 18:03:07,390 autoreload 9324 16788 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 18:03:09,436 autoreload 14840 15988 Watching for file changes with StatReloader
+INFO 2025-08-24 18:03:16,470 autoreload 14840 15988 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 18:03:18,416 autoreload 1712 11460 Watching for file changes with StatReloader
+INFO 2025-08-24 18:03:26,615 basehttp 1712 18072 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:03:27,052 basehttp 1712 18072 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:03:27,084 basehttp 1712 23948 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:03:27,086 basehttp 1712 18072 "GET /api/dashboard/ HTTP/1.1" 200 254
+ERROR 2025-08-24 18:03:29,782 openai_client 1712 18072 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 89, in get_response
+    response = chat.send_message(latest_message, generation_config=generation_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\generativeai\generative_models.py", line 578, in send_message
+    response = self.model.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\generativeai\generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\gapic_v1\method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\.env\Lib\site-packages\google\api_core\grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.InvalidArgument: 400 Content with system role is not supported.
+ERROR 2025-08-24 18:03:30,651 openai_client 1712 18072 Failed to get chatbot response: Gemini API request failed: 400 Content with system role is not supported.
+INFO 2025-08-24 18:03:30,789 basehttp 1712 18072 "POST /api/chat HTTP/1.1" 200 213
+ERROR 2025-08-24 18:03:50,550 openai_client 22564 11324 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 76, in get_response
+    raise GeminiClientError("At least 2 messages required (system + user)")
+main.services.openai_client.GeminiClientError: At least 2 messages required (system + user)
+ERROR 2025-08-24 18:04:09,306 openai_client 12968 19388 Gemini API request failed
+Traceback (most recent call last):
+  File "F:\python django chatbot app\mindEase\main\services\openai_client.py", line 89, in get_response
+    response = chat.send_message(latest_message, generation_config=generation_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\generativeai\generative_models.py", line 578, in send_message
+    response = self.model.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\generativeai\generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\gapic_v1\method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\python django chatbot app\mindEase\venv\Lib\site-packages\google\api_core\grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.InvalidArgument: 400 Content with system role is not supported.
+INFO 2025-08-24 18:04:22,929 autoreload 1712 11460 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 18:04:27,607 autoreload 11004 12736 Watching for file changes with StatReloader
+INFO 2025-08-24 18:04:43,585 autoreload 11004 12736 F:\python django chatbot app\mindEase\main\services\openai_client.py changed, reloading.
+INFO 2025-08-24 18:04:46,235 autoreload 19296 8512 Watching for file changes with StatReloader
+INFO 2025-08-24 18:04:50,681 basehttp 19296 23444 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:04:51,380 basehttp 19296 23444 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:04:51,403 basehttp 19296 17596 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:04:51,675 basehttp 19296 23444 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 18:04:55,221 basehttp 19296 23444 "POST /api/chat HTTP/1.1" 200 471
+INFO 2025-08-24 18:05:03,888 basehttp 19296 23444 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:05:04,411 basehttp 19296 23444 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:05:04,478 basehttp 19296 23444 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 18:05:04,478 basehttp 19296 17596 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:05:11,321 basehttp 19296 23444 "POST /api/chat HTTP/1.1" 200 2346
+INFO 2025-08-24 18:05:16,542 basehttp 19296 23444 "POST /api/chat HTTP/1.1" 200 557
+INFO 2025-08-24 18:05:21,029 basehttp 19296 23444 "POST /api/chat HTTP/1.1" 200 1593
+INFO 2025-08-24 18:05:23,411 autoreload 19296 8512 F:\python django chatbot app\mindEase\main\services\chat_service.py changed, reloading.
+INFO 2025-08-24 18:05:27,766 autoreload 20896 9052 Watching for file changes with StatReloader
+INFO 2025-08-24 18:05:33,892 basehttp 20896 2004 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:05:34,237 basehttp 20896 2004 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:05:34,262 basehttp 20896 10484 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:05:34,270 basehttp 20896 2004 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 18:06:55,908 autoreload 20896 9052 F:\python django chatbot app\mindEase\main\services\chat_service.py changed, reloading.
+INFO 2025-08-24 18:06:57,944 autoreload 20780 21400 Watching for file changes with StatReloader
+INFO 2025-08-24 18:07:15,714 autoreload 20780 21400 F:\python django chatbot app\mindEase\main\urls.py changed, reloading.
+INFO 2025-08-24 18:07:17,925 autoreload 4644 19184 Watching for file changes with StatReloader
+INFO 2025-08-24 18:09:17,698 basehttp 4644 24532 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:09:18,475 basehttp 4644 24532 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:09:18,508 basehttp 4644 24532 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 18:09:18,508 basehttp 4644 21680 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:09:22,727 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 596
+INFO 2025-08-24 18:09:27,999 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 473
+INFO 2025-08-24 18:09:32,473 basehttp 4644 21680 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:09:32,975 basehttp 4644 21680 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:09:33,009 basehttp 4644 24532 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:09:33,009 basehttp 4644 21680 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:11:50,619 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 538
+INFO 2025-08-24 18:12:00,196 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 606
+INFO 2025-08-24 18:12:07,990 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 496
+INFO 2025-08-24 18:12:13,204 basehttp 4644 21680 "POST /api/chat HTTP/1.1" 200 2346
+INFO 2025-08-24 18:12:41,203 basehttp 4644 21680 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:12:41,210 basehttp 4644 21680 "GET /auth/ HTTP/1.1" 200 5125
+WARNING 2025-08-24 18:12:41,452 log 4644 21680 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:12:41,454 basehttp 4644 21680 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:12:50,348 user_service 4644 21680 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 18:12:50,556 basehttp 4644 21680 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:12:50,568 basehttp 4644 21680 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:12:50,775 basehttp 4644 21680 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:12:50,783 basehttp 4644 24532 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:12:50,799 basehttp 4644 21680 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:13:03,264 basehttp 4644 22236 "GET /api/chat HTTP/1.1" 302 0
+WARNING 2025-08-24 18:13:03,264 log 4644 22236 Not Found: /accounts/login/
+WARNING 2025-08-24 18:13:03,275 basehttp 4644 22236 "GET /accounts/login/?next=/api/chat HTTP/1.1" 404 4896
+INFO 2025-08-24 18:13:30,126 autoreload 4644 19184 F:\python django chatbot app\mindEase\mindEase\settings.py changed, reloading.
+INFO 2025-08-24 18:13:33,201 autoreload 2492 3168 Watching for file changes with StatReloader
+INFO 2025-08-24 18:13:40,854 basehttp 2492 14524 "POST /api/chat HTTP/1.1" 200 595
+INFO 2025-08-24 18:13:42,259 basehttp 2492 14524 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:13:42,468 basehttp 2492 14524 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:13:42,485 basehttp 2492 25144 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:13:42,486 basehttp 2492 14524 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:14:16,300 autoreload 2492 3168 F:\python django chatbot app\mindEase\main\views.py changed, reloading.
+INFO 2025-08-24 18:14:19,219 autoreload 13260 24748 Watching for file changes with StatReloader
+INFO 2025-08-24 18:14:27,252 autoreload 13260 24748 F:\python django chatbot app\mindEase\main\views.py changed, reloading.
+INFO 2025-08-24 18:14:28,165 autoreload 25152 15664 Watching for file changes with StatReloader
+INFO 2025-08-24 18:15:57,729 basehttp 25152 15280 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:15:58,160 views 25152 15280 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:15:58,165 views 25152 15280 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 35 messages
+INFO 2025-08-24 18:15:58,167 basehttp 25152 15280 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:15:58,189 basehttp 25152 17996 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:15:58,189 basehttp 25152 15280 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:16:03,715 basehttp 25152 15280 "POST /api/chat HTTP/1.1" 200 2139
+INFO 2025-08-24 18:16:07,030 basehttp 25152 15280 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:16:07,198 views 25152 15280 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:16:07,203 views 25152 15280 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 37 messages
+INFO 2025-08-24 18:16:07,204 basehttp 25152 15280 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:16:07,221 basehttp 25152 15280 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:16:07,223 basehttp 25152 17996 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:19:19,086 basehttp 25152 1452 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:19:19,268 views 25152 1452 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:19:19,272 views 25152 1452 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 37 messages
+INFO 2025-08-24 18:19:19,274 basehttp 25152 1452 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:19:19,291 basehttp 25152 22168 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:19:19,292 basehttp 25152 1452 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:19:23,635 basehttp 25152 1452 "POST /api/chat HTTP/1.1" 200 692
+INFO 2025-08-24 18:19:25,329 basehttp 25152 1452 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:19:25,522 views 25152 1452 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:19:25,525 views 25152 1452 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:19:25,527 basehttp 25152 1452 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:19:25,540 basehttp 25152 22168 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:19:25,545 basehttp 25152 1452 "GET /api/doctors/ HTTP/1.1" 200 15
+WARNING 2025-08-24 18:20:03,252 log 25152 1452 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:20:03,253 basehttp 25152 1452 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:20:32,264 views 3532 21444 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:20:32,267 views 3532 21444 Retrieved 39 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:21:01,368 basehttp 25152 1452 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:21:01,410 log 25152 1452 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:21:01,411 basehttp 25152 1452 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:21:01,807 views 25152 1452 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:21:01,809 views 25152 1452 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:21:01,811 basehttp 25152 1452 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:21:01,829 basehttp 25152 22168 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:21:01,835 basehttp 25152 1452 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:21:54,602 basehttp 25152 25256 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:21:54,617 basehttp 25152 25256 "GET /auth/?next=/api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 18:21:55,028 log 25152 25256 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:21:55,029 basehttp 25152 25256 "GET /auth/api/chat HTTP/1.1" 404 4875
+WARNING 2025-08-24 18:21:57,305 user_service 25152 25256 Authentication failed for user sa@gmailcom
+INFO 2025-08-24 18:21:57,306 basehttp 25152 25256 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:21:57,311 basehttp 25152 25256 "GET /auth/ HTTP/1.1" 200 4982
+WARNING 2025-08-24 18:21:57,454 log 25152 25256 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:21:57,456 basehttp 25152 25256 "GET /auth/api/chat HTTP/1.1" 404 4875
+WARNING 2025-08-24 18:22:07,138 user_service 25152 25256 Authentication failed for user sa@gmailcom
+INFO 2025-08-24 18:22:07,138 basehttp 25152 25256 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:22:07,138 basehttp 25152 25256 "GET /auth/ HTTP/1.1" 200 4982
+WARNING 2025-08-24 18:22:07,230 log 25152 25256 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:22:07,230 basehttp 25152 25256 "GET /auth/api/chat HTTP/1.1" 404 4875
+WARNING 2025-08-24 18:22:19,291 user_service 25152 25256 Authentication failed for user sa@gmailcom
+INFO 2025-08-24 18:22:19,291 basehttp 25152 25256 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:22:19,291 basehttp 25152 25256 "GET /auth/ HTTP/1.1" 200 4982
+WARNING 2025-08-24 18:22:19,383 log 25152 25256 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:22:19,383 basehttp 25152 25256 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:22:31,707 basehttp 25152 1452 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:22:32,311 log 25152 22168 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:22:32,312 basehttp 25152 22168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:22:32,639 views 25152 1452 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:22:32,640 views 25152 1452 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:22:32,640 basehttp 25152 1452 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:22:32,667 basehttp 25152 22168 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:22:32,675 basehttp 25152 22464 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:24:02,605 basehttp 25152 22464 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:24:03,215 log 25152 22168 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:24:03,216 basehttp 25152 22168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:24:03,538 views 25152 22464 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:24:03,541 views 25152 22464 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:24:03,542 basehttp 25152 22464 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:24:03,564 basehttp 25152 1452 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:24:03,565 basehttp 25152 22168 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:24:47,851 autoreload 18500 216 Watching for file changes with StatReloader
+INFO 2025-08-24 18:24:59,984 basehttp 18500 14792 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:25:00,559 log 18500 16608 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:25:00,559 basehttp 18500 16608 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:25:00,839 views 18500 14792 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:25:00,842 views 18500 14792 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:25:00,844 basehttp 18500 14792 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:25:00,913 basehttp 18500 15088 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:25:00,913 basehttp 18500 16608 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:25:48,879 basehttp 18500 16608 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:25:49,482 log 18500 15088 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:25:49,486 basehttp 18500 15088 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:25:49,757 views 18500 16608 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:25:49,761 views 18500 16608 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:25:49,762 basehttp 18500 16608 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:25:49,784 basehttp 18500 14792 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:25:49,785 basehttp 18500 15088 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:27:25,287 autoreload 7164 22676 Watching for file changes with StatReloader
+INFO 2025-08-24 18:27:29,899 basehttp 7164 3416 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:27:30,474 log 7164 14848 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:27:30,475 basehttp 7164 14848 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:27:30,733 views 7164 3416 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:27:30,737 views 7164 3416 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:27:30,744 basehttp 7164 3416 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:27:30,752 basehttp 7164 2096 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:27:30,754 basehttp 7164 14848 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:31:55,440 autoreload 22076 21952 Watching for file changes with StatReloader
+INFO 2025-08-24 18:32:22,574 basehttp 22076 15652 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 18:32:22,634 basehttp 22076 15652 "GET /auth/ HTTP/1.1" 200 4678
+INFO 2025-08-24 18:32:22,768 basehttp 22076 15652 "GET /static/css/style.css HTTP/1.1" 200 4049
+INFO 2025-08-24 18:32:22,768 basehttp 22076 20852 "GET /static/js/main.js HTTP/1.1" 200 385
+INFO 2025-08-24 18:32:22,785 basehttp 22076 20852 "GET /static/js/chatbot.js HTTP/1.1" 200 10369
+INFO 2025-08-24 18:32:22,793 basehttp 22076 20852 "GET /static/js/auth.js HTTP/1.1" 200 776
+INFO 2025-08-24 18:32:22,799 basehttp 22076 20852 "GET /static/js/dashboard.js HTTP/1.1" 200 535
+INFO 2025-08-24 18:32:22,804 basehttp 22076 20852 "GET /static/js/resources.js HTTP/1.1" 200 42
+INFO 2025-08-24 18:32:22,824 basehttp 22076 20852 "GET /static/js/professionals.js HTTP/1.1" 200 5459
+WARNING 2025-08-24 18:32:26,166 log 22076 24668 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:32:26,166 basehttp 22076 24668 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:32:34,181 user_service 22076 25172 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 18:32:35,060 basehttp 22076 25172 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:32:35,130 basehttp 22076 25172 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:32:35,181 basehttp 22076 25172 "GET /static/img/doctor-avatar.svg HTTP/1.1" 200 365669
+INFO 2025-08-24 18:32:37,392 views 22076 25172 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:32:37,397 views 22076 25172 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 39 messages
+INFO 2025-08-24 18:32:37,398 basehttp 22076 25172 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:32:37,428 basehttp 22076 7120 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:32:37,428 basehttp 22076 25172 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:32:37,435 views 22076 7120 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:32:37,440 views 22076 7120 Retrieved 39 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:32:37,441 basehttp 22076 7120 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 16539
+WARNING 2025-08-24 18:32:43,506 log 22076 14984 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:32:43,506 basehttp 22076 14984 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:33:08,828 basehttp 22076 17936 "POST /api/chat HTTP/1.1" 200 726
+INFO 2025-08-24 18:33:08,839 views 22076 17936 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:33:08,843 views 22076 17936 Retrieved 41 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:33:08,844 basehttp 22076 17936 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 17323
+INFO 2025-08-24 18:33:37,254 basehttp 22076 24632 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:33:37,281 basehttp 22076 24632 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:33:37,303 log 22076 24632 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:33:37,309 basehttp 22076 24632 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:33:38,913 views 22076 24632 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:33:38,917 views 22076 24632 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 41 messages
+INFO 2025-08-24 18:33:38,918 basehttp 22076 24632 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:33:38,934 basehttp 22076 6952 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:33:38,935 basehttp 22076 24632 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:33:38,944 views 22076 6952 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:33:38,947 views 22076 6952 Retrieved 41 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:33:38,948 basehttp 22076 6952 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 17323
+INFO 2025-08-24 18:35:49,474 basehttp 22076 21336 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:35:49,523 basehttp 22076 21336 "GET /static/js/chatbot.js HTTP/1.1" 200 10475
+WARNING 2025-08-24 18:35:49,530 log 22076 21336 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:35:49,530 basehttp 22076 21336 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:35:51,260 views 22076 21336 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:35:51,262 views 22076 21336 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 41 messages
+INFO 2025-08-24 18:35:51,263 basehttp 22076 21336 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:35:51,282 basehttp 22076 3804 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:35:51,286 basehttp 22076 21336 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:35:51,286 views 22076 9332 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:35:51,292 views 22076 9332 Retrieved 41 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:35:51,293 basehttp 22076 9332 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 17323
+INFO 2025-08-24 18:36:06,066 basehttp 22076 13000 "POST /api/chat HTTP/1.1" 200 692
+INFO 2025-08-24 18:36:06,082 views 22076 13000 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:36:06,084 views 22076 13000 Retrieved 43 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:36:06,086 basehttp 22076 13000 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 18080
+INFO 2025-08-24 18:37:12,152 basehttp 22076 10552 "POST /api/chat HTTP/1.1" 200 563
+INFO 2025-08-24 18:37:12,166 views 22076 10552 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:37:12,170 views 22076 10552 Retrieved 45 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:37:12,171 basehttp 22076 10552 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 18696
+INFO 2025-08-24 18:41:11,110 basehttp 22076 18864 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:41:11,163 basehttp 22076 18864 "GET /static/js/chatbot.js HTTP/1.1" 200 10291
+WARNING 2025-08-24 18:41:11,166 log 22076 18864 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:41:11,166 basehttp 22076 18864 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:41:12,688 views 22076 18864 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:41:12,692 views 22076 18864 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 45 messages
+INFO 2025-08-24 18:41:12,693 basehttp 22076 18864 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:41:12,715 basehttp 22076 18864 "GET /api/dashboard/ HTTP/1.1" 200 257
+INFO 2025-08-24 18:41:12,715 basehttp 22076 10580 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:41:12,717 views 22076 13832 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:41:12,721 views 22076 13832 Retrieved 45 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:41:12,722 basehttp 22076 13832 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 18696
+INFO 2025-08-24 18:41:15,816 basehttp 22076 13832 "POST /api/chat HTTP/1.1" 200 667
+INFO 2025-08-24 18:41:15,832 views 22076 13832 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:41:15,832 views 22076 13832 Retrieved 47 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:41:15,832 basehttp 22076 13832 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 19430
+INFO 2025-08-24 18:41:39,386 basehttp 22076 3768 "POST /api/chat HTTP/1.1" 200 596
+INFO 2025-08-24 18:41:39,399 views 22076 3768 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:41:39,403 views 22076 3768 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:41:39,404 basehttp 22076 3768 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 18:44:54,611 autoreload 12524 5188 Watching for file changes with StatReloader
+INFO 2025-08-24 18:45:07,150 basehttp 12524 21140 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 18:45:07,182 basehttp 12524 21140 "GET /static/css/style.css HTTP/1.1" 200 4049
+INFO 2025-08-24 18:45:07,210 basehttp 12524 10536 "GET /static/img/doctor-avatar.svg HTTP/1.1" 200 365669
+INFO 2025-08-24 18:45:07,210 basehttp 12524 21140 "GET /static/js/chatbot.js HTTP/1.1" 200 11216
+WARNING 2025-08-24 18:45:07,225 log 12524 21140 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:45:07,225 basehttp 12524 21140 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:45:07,231 basehttp 12524 10536 "GET /static/js/main.js HTTP/1.1" 200 385
+INFO 2025-08-24 18:45:07,236 basehttp 12524 10536 "GET /static/js/dashboard.js HTTP/1.1" 200 535
+INFO 2025-08-24 18:45:07,241 basehttp 12524 10536 "GET /static/js/resources.js HTTP/1.1" 200 42
+INFO 2025-08-24 18:45:07,260 basehttp 12524 21140 "GET /static/js/auth.js HTTP/1.1" 200 776
+INFO 2025-08-24 18:45:07,260 basehttp 12524 10536 "GET /static/js/professionals.js HTTP/1.1" 200 5459
+INFO 2025-08-24 18:45:07,821 views 12524 10536 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:45:07,840 basehttp 12524 6128 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:45:08,027 basehttp 12524 21140 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:45:08,027 views 12524 10536 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 18:45:08,029 basehttp 12524 10536 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:45:08,046 views 12524 10536 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:45:08,863 views 12524 10536 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:45:08,863 basehttp 12524 10536 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 18:45:26,398 basehttp 12524 24364 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:45:26,404 basehttp 12524 24364 "GET /auth/ HTTP/1.1" 200 5088
+INFO 2025-08-24 18:45:26,432 basehttp 12524 24364 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:45:26,450 log 12524 24364 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:45:26,451 basehttp 12524 24364 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:45:26,595 log 12524 24364 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:45:26,596 basehttp 12524 24364 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:45:33,030 basehttp 12524 17012 "GET /auth/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 18:45:33,056 log 12524 17012 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:45:33,057 basehttp 12524 17012 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:45:33,060 basehttp 12524 17012 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:45:33,204 log 12524 17012 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:45:33,205 basehttp 12524 17012 "GET /auth/api/chat HTTP/1.1" 404 4875
+ERROR 2025-08-24 18:46:01,809 user_service 12524 21156 Failed to create user sid@gmail.com: Doctors must specify a specialization
+INFO 2025-08-24 18:46:01,810 basehttp 12524 21156 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:46:01,815 basehttp 12524 21156 "GET /auth/ HTTP/1.1" 200 5015
+INFO 2025-08-24 18:46:01,833 basehttp 12524 21156 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:46:01,846 log 12524 21156 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:46:01,847 basehttp 12524 21156 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:46:01,956 log 12524 21156 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:46:01,958 basehttp 12524 21156 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:46:33,199 user_service 12524 20004 User sid@gmail.com created successfully with type patient
+INFO 2025-08-24 18:46:33,688 basehttp 12524 20004 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:46:33,703 basehttp 12524 20004 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:46:33,748 log 12524 20004 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-24 18:46:33,749 basehttp 12524 13948 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:46:33,750 basehttp 12524 20004 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:46:33,980 views 12524 20004 Chat GET request from user: sid@gmail.com
+INFO 2025-08-24 18:46:35,108 views 12524 20004 Retrieved conversation: c8846974-3d32-4c00-af77-869a5044f862 with 1 messages
+INFO 2025-08-24 18:46:35,124 basehttp 12524 20004 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:46:35,124 basehttp 12524 13948 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 18:46:35,137 views 12524 20004 Getting conversation c8846974-3d32-4c00-af77-869a5044f862 for user: sid@gmail.com
+INFO 2025-08-24 18:46:35,139 views 12524 20004 Retrieved 1 messages for conversation c8846974-3d32-4c00-af77-869a5044f862
+INFO 2025-08-24 18:46:35,142 basehttp 12524 20004 "GET /api/conversation/c8846974-3d32-4c00-af77-869a5044f862/ HTTP/1.1" 200 662
+INFO 2025-08-24 18:46:35,142 basehttp 12524 24340 "GET /api/doctors/ HTTP/1.1" 200 15
+INFO 2025-08-24 18:47:13,250 basehttp 12524 7828 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:47:13,254 basehttp 12524 7828 "GET /auth/ HTTP/1.1" 200 5124
+WARNING 2025-08-24 18:47:13,285 log 12524 7828 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-24 18:47:13,287 basehttp 12524 18036 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:47:13,287 basehttp 12524 7828 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:47:13,405 log 12524 7828 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:47:13,407 basehttp 12524 7828 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:47:22,445 basehttp 12524 15444 "GET /auth/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 18:47:22,471 log 12524 15444 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:47:22,473 basehttp 12524 15444 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:47:22,600 log 12524 15444 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:47:22,601 basehttp 12524 15444 "GET /auth/api/chat HTTP/1.1" 404 4875
+ERROR 2025-08-24 18:47:43,743 user_service 12524 18424 Failed to create user sid@gmail.com: Email already registered
+INFO 2025-08-24 18:47:43,749 basehttp 12524 18424 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:47:43,753 basehttp 12524 18424 "GET /auth/ HTTP/1.1" 200 5002
+INFO 2025-08-24 18:47:43,763 basehttp 12524 18424 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:47:43,782 log 12524 18424 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:47:43,784 basehttp 12524 18424 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:47:43,908 log 12524 18424 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:47:43,909 basehttp 12524 18424 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:48:08,339 user_service 12524 12616 User sj@gmail.com created successfully with type doctor
+INFO 2025-08-24 18:48:08,582 basehttp 12524 12616 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:48:08,631 basehttp 12524 12616 "GET / HTTP/1.1" 200 9094
+WARNING 2025-08-24 18:48:08,664 log 12524 12616 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-24 18:48:08,665 basehttp 12524 2380 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:48:08,665 basehttp 12524 12616 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:48:08,825 log 12524 12616 Forbidden: /api/dashboard/
+INFO 2025-08-24 18:48:08,828 views 12524 2380 Chat GET request from user: sj@gmail.com
+WARNING 2025-08-24 18:48:08,828 basehttp 12524 12616 "GET /api/dashboard/ HTTP/1.1" 403 26
+INFO 2025-08-24 18:48:08,918 views 12524 2380 Retrieved conversation: bd183860-e0f7-42f5-8e6f-97f6dec7e78a with 1 messages
+INFO 2025-08-24 18:48:08,919 basehttp 12524 2380 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:48:08,922 views 12524 2380 Getting conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a for user: sj@gmail.com
+INFO 2025-08-24 18:48:08,931 views 12524 2380 Retrieved 1 messages for conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a
+INFO 2025-08-24 18:48:08,932 basehttp 12524 2380 "GET /api/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/ HTTP/1.1" 200 662
+INFO 2025-08-24 18:48:19,395 basehttp 12524 18408 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:48:19,399 basehttp 12524 18408 "GET /auth/ HTTP/1.1" 200 5126
+WARNING 2025-08-24 18:48:19,434 log 12524 18408 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:48:19,435 basehttp 12524 18408 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 18:48:19,534 log 12524 18408 Not Found: /auth/api/chat
+WARNING 2025-08-24 18:48:19,535 basehttp 12524 18408 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 18:48:30,172 user_service 12524 2096 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 18:48:30,389 basehttp 12524 2096 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 18:48:30,405 basehttp 12524 2096 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:48:30,436 log 12524 2096 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-24 18:48:30,437 basehttp 12524 3456 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 18:48:30,438 basehttp 12524 2096 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:48:30,605 views 12524 3456 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:48:30,607 views 12524 3456 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 18:48:30,608 basehttp 12524 3456 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:48:30,625 basehttp 12524 2096 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 18:48:30,625 basehttp 12524 3456 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:48:30,631 views 12524 2096 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:48:30,636 views 12524 2096 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:48:30,638 basehttp 12524 2096 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 18:48:33,991 log 12524 25456 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 18:48:33,991 basehttp 12524 25456 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+INFO 2025-08-24 18:50:55,963 autoreload 13884 16444 Watching for file changes with StatReloader
+INFO 2025-08-24 18:51:01,185 basehttp 13884 13056 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 18:51:01,207 log 13884 13056 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 18:51:01,208 basehttp 13884 13056 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 18:51:01,213 basehttp 13884 13056 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+INFO 2025-08-24 18:51:01,462 views 13884 13056 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 18:51:01,465 views 13884 13056 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 18:51:01,466 basehttp 13884 13056 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 18:51:01,484 basehttp 13884 13056 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 18:51:01,484 basehttp 13884 10436 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 18:51:01,489 views 13884 13056 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 18:51:01,493 views 13884 13056 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 18:51:01,495 basehttp 13884 13056 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 18:51:04,779 log 13884 2312 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 18:51:04,779 basehttp 13884 2312 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+WARNING 2025-08-24 18:51:27,634 log 13884 12432 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 18:51:27,634 basehttp 13884 12432 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+WARNING 2025-08-24 19:06:48,918 log 13056 16496 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:06:48,918 log 13056 20556 Not Found: /static/js/chatbot.js
+WARNING 2025-08-24 19:06:49,064 log 13056 20556 Not Found: /static/js/chatbot.js
+INFO 2025-08-24 19:07:28,889 autoreload 23928 4568 Watching for file changes with StatReloader
+INFO 2025-08-24 19:07:33,757 basehttp 23928 11216 "GET / HTTP/1.1" 200 16479
+INFO 2025-08-24 19:07:33,779 basehttp 23928 11216 "GET /static/js/chatbot.js HTTP/1.1" 200 11216
+WARNING 2025-08-24 19:07:33,816 log 23928 11216 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:07:33,816 basehttp 23928 11216 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:07:34,006 views 23928 11216 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:07:34,010 views 23928 11216 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:07:34,012 basehttp 23928 11216 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:07:34,037 basehttp 23928 22000 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:07:34,038 basehttp 23928 11216 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:07:34,045 views 23928 22000 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:07:34,050 views 23928 22000 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:07:34,052 basehttp 23928 22000 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 19:07:39,945 log 23928 18632 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 19:07:39,945 basehttp 23928 18632 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+WARNING 2025-08-24 19:21:42,215 log 14832 9700 Not Found: /static/js/chatbot.js
+WARNING 2025-08-24 19:21:42,220 log 14832 9388 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:21:42,389 log 14832 9388 Not Found: /static/js/chatbot.js
+INFO 2025-08-24 19:22:22,560 autoreload 15444 2392 Watching for file changes with StatReloader
+INFO 2025-08-24 19:22:28,381 basehttp 15444 21316 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 19:22:28,399 log 15444 21316 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:22:28,400 basehttp 15444 21316 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:22:28,403 basehttp 15444 21316 "GET /static/js/chatbot.js HTTP/1.1" 200 11216
+INFO 2025-08-24 19:22:28,627 views 15444 21316 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:22:28,643 basehttp 15444 23156 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:22:28,732 views 15444 21316 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:22:28,733 basehttp 15444 21316 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:22:28,740 basehttp 15444 23156 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:22:28,742 views 15444 21316 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:22:28,746 views 15444 21316 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:22:28,747 basehttp 15444 21316 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 19:22:34,273 log 15444 21924 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 19:22:34,273 basehttp 15444 21924 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+INFO 2025-08-24 19:23:03,825 basehttp 15444 21316 "GET / HTTP/1.1" 200 16479
+WARNING 2025-08-24 19:23:03,849 log 15444 21316 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:23:03,850 basehttp 15444 21316 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:23:04,010 views 15444 21316 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:23:04,013 views 15444 21316 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:23:04,014 basehttp 15444 21316 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:23:04,036 basehttp 15444 21316 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:23:04,037 basehttp 15444 23156 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:23:04,039 views 15444 16732 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:23:04,044 views 15444 16732 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:23:04,045 basehttp 15444 16732 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 19:23:07,621 log 15444 15580 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 19:23:07,621 basehttp 15444 15580 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+INFO 2025-08-24 19:23:37,158 basehttp 15444 16732 "GET / HTTP/1.1" 200 16470
+WARNING 2025-08-24 19:23:37,179 log 15444 16732 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:23:37,180 basehttp 15444 16732 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:23:37,419 views 15444 16732 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:23:37,423 views 15444 16732 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:23:37,424 basehttp 15444 16732 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:23:37,443 basehttp 15444 23156 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:23:37,444 basehttp 15444 16732 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:23:37,447 views 15444 21316 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:23:37,451 views 15444 21316 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:23:37,452 basehttp 15444 21316 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:25:12,961 autoreload 15444 2392 F:\python django chatbot app\mindEase\mindEase\settings.py changed, reloading.
+INFO 2025-08-24 19:25:13,882 autoreload 21156 17816 Watching for file changes with StatReloader
+INFO 2025-08-24 19:25:26,039 basehttp 21156 16952 "GET / HTTP/1.1" 200 16470
+WARNING 2025-08-24 19:25:26,089 log 21156 16952 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:25:26,097 basehttp 21156 16952 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:25:26,321 views 21156 16952 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:25:26,325 views 21156 16952 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:25:26,325 basehttp 21156 16952 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:25:26,344 basehttp 21156 2532 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:25:26,346 basehttp 21156 16952 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:25:26,350 views 21156 2532 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:25:26,353 views 21156 2532 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:25:26,354 basehttp 21156 2532 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 19:25:29,338 consumers 7820 18712 Unauthenticated user attempted to connect to WebSocket
+WARNING 2025-08-24 19:27:26,163 log 21156 25408 Not Found: /ws/doctor_chat/2/5/
+WARNING 2025-08-24 19:27:26,163 basehttp 21156 25408 "GET /ws/doctor_chat/2/5/ HTTP/1.1" 404 4893
+INFO 2025-08-24 19:27:36,923 consumers 7820 18712 User mark@gmail.com connected to chat room chat_2_5
+INFO 2025-08-24 19:30:45,472 basehttp 21156 21088 "GET / HTTP/1.1" 200 16470
+INFO 2025-08-24 19:30:45,485 consumers 7820 18712 User mark@gmail.com disconnected from chat_2_5
+WARNING 2025-08-24 19:30:45,503 log 21156 21088 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:30:45,504 basehttp 21156 21088 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:30:45,507 basehttp 21156 21088 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+INFO 2025-08-24 19:30:45,741 views 21156 21088 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:30:45,744 views 21156 21088 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:30:45,745 basehttp 21156 21088 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:30:45,762 basehttp 21156 15644 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:30:45,762 basehttp 21156 21088 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:30:45,767 views 21156 15644 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:30:45,772 views 21156 15644 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:30:45,772 basehttp 21156 15644 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 19:30:48,200 consumers 7820 18712 Unauthenticated user attempted to connect to WebSocket
+INFO 2025-08-24 19:32:04,703 basehttp 21156 15644 "GET / HTTP/1.1" 200 16470
+WARNING 2025-08-24 19:32:04,728 log 21156 15644 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:32:04,729 basehttp 21156 15644 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:32:05,030 views 21156 15644 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:32:05,034 views 21156 15644 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:32:05,035 basehttp 21156 15644 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:32:05,055 basehttp 21156 21088 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:32:05,055 basehttp 21156 15644 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:32:05,060 views 21156 21088 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:32:05,065 views 21156 21088 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:32:05,067 basehttp 21156 21088 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:32:07,715 consumers 18356 22852 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:32:11,298 consumers 18356 15420 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:32:11,299 consumers 18356 22852 Error processing WebSocket message: User matching query does not exist.
+ERROR 2025-08-24 19:32:52,347 consumers 18356 15420 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:32:52,347 consumers 18356 22852 Error processing WebSocket message: User matching query does not exist.
+ERROR 2025-08-24 19:33:38,559 consumers 18356 15420 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:33:38,560 consumers 18356 22852 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:33:51,128 basehttp 21156 21088 "GET / HTTP/1.1" 200 16452
+WARNING 2025-08-24 19:33:51,178 log 21156 21088 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:33:51,178 basehttp 21156 21088 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:33:51,461 views 21156 21088 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:33:51,464 views 21156 21088 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:33:51,466 basehttp 21156 21088 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:33:51,487 basehttp 21156 15644 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:33:51,487 basehttp 21156 21088 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:33:51,495 views 21156 15644 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:33:51,501 views 21156 15644 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:33:51,502 basehttp 21156 15644 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:33:54,678 consumers 25544 17604 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:33:56,081 consumers 25544 16204 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:33:56,082 consumers 25544 17604 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:34:22,046 basehttp 21156 10948 "GET / HTTP/1.1" 200 16473
+WARNING 2025-08-24 19:34:22,075 log 21156 10948 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:34:22,075 basehttp 21156 10948 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:34:22,337 views 21156 10948 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:34:22,340 views 21156 10948 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:34:22,341 basehttp 21156 10948 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:34:22,359 basehttp 21156 396 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:34:22,360 basehttp 21156 10948 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:34:22,365 views 21156 396 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:34:22,369 views 21156 396 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:34:22,370 basehttp 21156 396 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:34:24,946 consumers 7368 5260 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:34:26,241 consumers 7368 19924 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:34:26,242 consumers 7368 5260 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:35:12,108 basehttp 21156 396 "GET / HTTP/1.1" 200 16542
+WARNING 2025-08-24 19:35:12,134 log 21156 396 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:35:12,134 basehttp 21156 396 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:35:12,343 views 21156 396 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:35:12,345 views 21156 396 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:35:12,346 basehttp 21156 396 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:35:12,370 basehttp 21156 10948 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:35:12,373 basehttp 21156 396 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:35:12,374 views 21156 11656 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:35:12,379 views 21156 11656 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:35:12,380 basehttp 21156 11656 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:35:14,830 consumers 14508 20484 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:35:15,928 consumers 14508 11532 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:35:15,929 consumers 14508 20484 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:37:42,126 basehttp 21156 11656 "GET / HTTP/1.1" 200 16575
+INFO 2025-08-24 19:37:42,134 consumers 14508 20484 User  disconnected from chat_5_None
+INFO 2025-08-24 19:37:42,146 basehttp 21156 11656 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 19:37:42,159 log 21156 11656 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:37:42,160 basehttp 21156 11656 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:37:42,392 views 21156 11656 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:37:42,395 views 21156 11656 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:37:42,396 basehttp 21156 11656 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:37:42,421 basehttp 21156 396 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:37:42,421 basehttp 21156 11656 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:37:42,427 views 21156 10948 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:37:42,431 views 21156 10948 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:37:42,433 basehttp 21156 10948 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:37:57,592 consumers 24860 15380 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:38:01,448 consumers 24860 19084 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:38:01,449 consumers 24860 15380 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:38:28,764 basehttp 21156 17280 "GET / HTTP/1.1" 200 16575
+INFO 2025-08-24 19:38:28,777 consumers 24860 15380 User  disconnected from chat_5_None
+WARNING 2025-08-24 19:38:28,798 log 21156 17280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:38:28,799 basehttp 21156 17280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:38:29,028 views 21156 17280 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:38:29,031 views 21156 17280 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:38:29,031 basehttp 21156 17280 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:38:29,050 basehttp 21156 17280 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:38:29,051 basehttp 21156 6348 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:38:29,056 views 21156 17280 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:38:29,060 views 21156 17280 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:38:29,062 basehttp 21156 17280 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:38:31,528 consumers 24860 15380 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:38:34,655 consumers 24860 19084 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:38:34,656 consumers 24860 15380 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:39:21,869 basehttp 21156 17280 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:39:21,878 basehttp 21156 17280 "GET /auth/ HTTP/1.1" 200 5088
+WARNING 2025-08-24 19:39:21,904 log 21156 17280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:39:21,904 basehttp 21156 17280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:39:22,068 consumers 24860 15380 User  disconnected from chat_5_None
+WARNING 2025-08-24 19:39:22,088 log 21156 17280 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:39:22,089 basehttp 21156 17280 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:39:32,911 user_service 21156 17280 User sid@gmail.com authenticated successfully
+INFO 2025-08-24 19:39:33,131 basehttp 21156 17280 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:39:33,146 basehttp 21156 17280 "GET / HTTP/1.1" 200 16575
+WARNING 2025-08-24 19:39:33,182 log 21156 17280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:39:33,183 basehttp 21156 17280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:39:33,395 views 21156 17280 Chat GET request from user: sid@gmail.com
+INFO 2025-08-24 19:39:33,398 views 21156 17280 Retrieved conversation: c8846974-3d32-4c00-af77-869a5044f862 with 1 messages
+INFO 2025-08-24 19:39:33,399 basehttp 21156 17280 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:39:33,416 basehttp 21156 6348 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:39:33,417 basehttp 21156 17280 "GET /api/dashboard/ HTTP/1.1" 200 254
+INFO 2025-08-24 19:39:33,424 views 21156 6348 Getting conversation c8846974-3d32-4c00-af77-869a5044f862 for user: sid@gmail.com
+INFO 2025-08-24 19:39:33,428 views 21156 6348 Retrieved 1 messages for conversation c8846974-3d32-4c00-af77-869a5044f862
+INFO 2025-08-24 19:39:33,429 basehttp 21156 6348 "GET /api/conversation/c8846974-3d32-4c00-af77-869a5044f862/ HTTP/1.1" 200 662
+INFO 2025-08-24 19:39:35,873 basehttp 21156 6348 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:39:35,891 basehttp 21156 6348 "GET /auth/ HTTP/1.1" 200 5087
+WARNING 2025-08-24 19:39:35,930 log 21156 6348 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:39:35,930 basehttp 21156 6348 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:39:36,024 log 21156 6348 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:39:36,025 basehttp 21156 6348 "GET /auth/api/chat HTTP/1.1" 404 4875
+WARNING 2025-08-24 19:39:59,554 user_service 21156 11632 Authentication failed for user sj@gmai.com
+INFO 2025-08-24 19:39:59,554 basehttp 21156 11632 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:39:59,569 basehttp 21156 11632 "GET /auth/ HTTP/1.1" 200 4982
+WARNING 2025-08-24 19:39:59,598 log 21156 11632 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:39:59,599 basehttp 21156 11632 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:39:59,694 log 21156 11632 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:39:59,694 basehttp 21156 11632 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:40:12,311 user_service 21156 11632 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 19:40:12,535 basehttp 21156 11632 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:40:12,545 basehttp 21156 11632 "GET / HTTP/1.1" 200 16575
+WARNING 2025-08-24 19:40:12,580 log 21156 11632 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:40:12,580 basehttp 21156 11632 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:40:12,748 views 21156 11632 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:40:12,751 views 21156 11632 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:40:12,752 basehttp 21156 11632 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:40:12,770 basehttp 21156 11632 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:40:12,770 basehttp 21156 8308 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:40:12,776 views 21156 11632 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:40:12,785 views 21156 11632 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:40:12,786 basehttp 21156 11632 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:40:19,521 basehttp 21156 25032 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:40:19,528 basehttp 21156 25032 "GET /auth/ HTTP/1.1" 200 5088
+WARNING 2025-08-24 19:40:19,561 log 21156 25032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:40:19,562 basehttp 21156 25032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:40:19,687 log 21156 25032 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:40:19,688 basehttp 21156 25032 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:40:37,575 user_service 21156 14744 User sj@gmail.com authenticated successfully
+INFO 2025-08-24 19:40:38,062 basehttp 21156 14744 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:40:38,073 basehttp 21156 14744 "GET / HTTP/1.1" 200 9094
+WARNING 2025-08-24 19:40:38,432 log 21156 7720 Forbidden: /api/dashboard/
+WARNING 2025-08-24 19:40:38,433 basehttp 21156 7720 "GET /api/dashboard/ HTTP/1.1" 403 26
+INFO 2025-08-24 19:40:38,442 views 21156 7720 Chat GET request from user: sj@gmail.com
+INFO 2025-08-24 19:40:38,448 views 21156 7720 Retrieved conversation: bd183860-e0f7-42f5-8e6f-97f6dec7e78a with 1 messages
+INFO 2025-08-24 19:40:38,450 basehttp 21156 7720 "GET /api/chat HTTP/1.1" 200 591
+WARNING 2025-08-24 19:40:38,459 log 21156 7720 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:40:38,461 basehttp 21156 7720 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:40:38,472 views 21156 7720 Getting conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a for user: sj@gmail.com
+INFO 2025-08-24 19:40:38,476 views 21156 7720 Retrieved 1 messages for conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a
+INFO 2025-08-24 19:40:38,478 basehttp 21156 7720 "GET /api/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/ HTTP/1.1" 200 662
+INFO 2025-08-24 19:41:13,145 basehttp 21156 12504 "GET / HTTP/1.1" 200 9085
+WARNING 2025-08-24 19:41:13,168 log 21156 12504 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:41:13,170 basehttp 21156 12504 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:41:13,388 log 21156 12504 Forbidden: /api/dashboard/
+WARNING 2025-08-24 19:41:13,389 basehttp 21156 12504 "GET /api/dashboard/ HTTP/1.1" 403 26
+INFO 2025-08-24 19:41:13,397 views 21156 19604 Chat GET request from user: sj@gmail.com
+INFO 2025-08-24 19:41:13,400 views 21156 19604 Retrieved conversation: bd183860-e0f7-42f5-8e6f-97f6dec7e78a with 1 messages
+INFO 2025-08-24 19:41:13,401 basehttp 21156 19604 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:41:13,409 views 21156 19604 Getting conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a for user: sj@gmail.com
+INFO 2025-08-24 19:41:13,411 views 21156 19604 Retrieved 1 messages for conversation bd183860-e0f7-42f5-8e6f-97f6dec7e78a
+INFO 2025-08-24 19:41:13,412 basehttp 21156 19604 "GET /api/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/ HTTP/1.1" 200 662
+INFO 2025-08-24 19:41:41,823 basehttp 21156 23948 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:41:41,829 basehttp 21156 23948 "GET /auth/ HTTP/1.1" 200 5089
+WARNING 2025-08-24 19:41:41,858 log 21156 23948 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:41:41,858 basehttp 21156 23948 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:41:41,967 log 21156 23948 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:41:41,969 basehttp 21156 23948 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:41:52,254 user_service 21156 17612 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 19:41:52,696 basehttp 21156 17612 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:41:52,705 basehttp 21156 17612 "GET / HTTP/1.1" 200 16575
+WARNING 2025-08-24 19:41:52,744 log 21156 17612 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:41:52,744 basehttp 21156 17612 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:41:52,917 views 21156 17612 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:41:52,920 views 21156 17612 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:41:52,920 basehttp 21156 17612 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:41:52,939 basehttp 21156 17612 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:41:52,939 basehttp 21156 16488 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:41:52,946 views 21156 17612 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:41:52,952 views 21156 17612 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:41:52,954 basehttp 21156 17612 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:41:55,910 consumers 24860 15380 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:41:59,375 consumers 24860 19084 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:41:59,376 consumers 24860 15380 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:45:05,905 basehttp 21156 24128 "GET / HTTP/1.1" 200 16701
+INFO 2025-08-24 19:45:05,931 basehttp 21156 24128 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 19:45:05,943 log 21156 24128 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:45:05,947 basehttp 21156 24128 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:45:06,296 views 21156 24128 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:45:06,300 views 21156 24128 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:45:06,302 basehttp 21156 24128 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:45:06,329 basehttp 21156 14208 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:45:06,335 basehttp 21156 24128 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:45:06,339 views 21156 14208 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:45:06,346 views 21156 14208 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:45:06,349 basehttp 21156 14208 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:45:09,017 consumers 6396 4336 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:45:13,363 consumers 6396 7180 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:45:13,455 consumers 6396 4336 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:47:22,106 views 21156 4020 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:47:22,153 views 21156 4020 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:47:22,153 basehttp 21156 4020 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:47:25,732 basehttp 21156 4020 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:47:25,773 basehttp 21156 4020 "GET /auth/ HTTP/1.1" 200 5088
+WARNING 2025-08-24 19:47:26,180 log 21156 4020 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:47:26,182 basehttp 21156 4020 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:47:27,215 basehttp 21156 4020 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 19:47:27,224 basehttp 21156 4020 "GET /auth/ HTTP/1.1" 200 4678
+INFO 2025-08-24 19:47:27,240 consumers 6396 4336 User  disconnected from chat_5_None
+WARNING 2025-08-24 19:47:27,280 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:47:27,280 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:47:27,612 log 21156 4020 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:47:27,614 basehttp 21156 4020 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:47:38,173 user_service 21156 4020 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 19:47:38,403 basehttp 21156 4020 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:47:38,437 basehttp 21156 4020 "GET / HTTP/1.1" 200 16701
+WARNING 2025-08-24 19:47:38,511 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:47:38,512 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:47:38,945 views 21156 4020 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:47:38,956 views 21156 4020 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:47:38,960 basehttp 21156 4020 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:47:38,995 basehttp 21156 14808 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:47:39,014 basehttp 21156 4020 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:47:39,014 views 21156 14808 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:47:39,033 views 21156 14808 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:47:39,035 basehttp 21156 14808 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:47:42,124 consumers 6396 4336 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:47:45,051 consumers 6396 7180 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:47:45,051 consumers 6396 4336 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:49:05,137 basehttp 21156 14808 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:49:05,172 basehttp 21156 14808 "GET /auth/ HTTP/1.1" 200 5088
+WARNING 2025-08-24 19:49:05,244 log 21156 14808 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:05,246 basehttp 21156 14808 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:49:05,673 log 21156 14808 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:49:05,675 basehttp 21156 14808 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:49:13,439 basehttp 21156 14808 "GET /admin HTTP/1.1" 301 0
+INFO 2025-08-24 19:49:13,481 basehttp 21156 4020 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:49:14,195 basehttp 21156 4020 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4172
+INFO 2025-08-24 19:49:14,296 basehttp 21156 4020 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-24 19:49:14,324 basehttp 21156 4020 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-24 19:49:14,324 basehttp 21156 4020 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-24 19:49:14,332 basehttp 21156 4020 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-24 19:49:14,361 basehttp 21156 4020 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-24 19:49:14,423 basehttp 21156 4020 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-24 19:49:14,485 basehttp 21156 4020 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-24 19:49:14,501 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:14,501 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:26,587 basehttp 21156 4020 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:49:26,742 basehttp 21156 4020 "GET /admin/ HTTP/1.1" 200 11420
+WARNING 2025-08-24 19:49:26,804 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:26,809 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:26,825 basehttp 21156 25280 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-24 19:49:26,841 basehttp 21156 9756 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-24 19:49:26,863 basehttp 21156 4020 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-24 19:49:31,477 basehttp 21156 4020 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:49:31,528 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:31,540 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:31,561 basehttp 21156 9756 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-08-24 19:49:31,574 basehttp 21156 4728 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-08-24 19:49:31,578 basehttp 21156 1512 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-24 19:49:31,585 basehttp 21156 9756 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-08-24 19:49:31,621 basehttp 21156 25280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:49:31,631 basehttp 21156 25280 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-24 19:49:31,636 basehttp 21156 4728 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-08-24 19:49:31,642 basehttp 21156 1512 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-08-24 19:49:31,650 basehttp 21156 4020 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-08-24 19:49:31,661 basehttp 21156 25280 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-24 19:49:31,771 basehttp 21156 7364 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-08-24 19:49:31,836 basehttp 21156 7364 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-24 19:49:31,874 basehttp 21156 9756 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-08-24 19:49:31,928 basehttp 21156 7364 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-24 19:49:31,933 basehttp 21156 25280 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-08-24 19:49:31,943 basehttp 21156 9756 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-24 19:49:42,673 basehttp 21156 9756 "GET /admin/main/useractivity/ HTTP/1.1" 200 14077
+WARNING 2025-08-24 19:49:42,703 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:42,706 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:42,710 basehttp 21156 25280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:49:45,797 basehttp 21156 25280 "GET /admin/main/profile/ HTTP/1.1" 200 16778
+WARNING 2025-08-24 19:49:45,838 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:45,841 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:45,842 basehttp 21156 25280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:49:46,625 basehttp 21156 25280 "GET /admin/main/moodlog/ HTTP/1.1" 200 22326
+WARNING 2025-08-24 19:49:46,659 log 21156 25280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:46,660 basehttp 21156 25280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:46,666 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:49:48,338 basehttp 21156 9756 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:49:48,364 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:49:48,367 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:49:48,372 basehttp 21156 25280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:07,937 basehttp 21156 25280 "GET /admin/main/message/?o=6.-5 HTTP/1.1" 200 58007
+WARNING 2025-08-24 19:50:07,998 log 21156 25280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:07,998 basehttp 21156 25280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:08,011 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:18,610 basehttp 21156 9756 "GET /admin/main/profile/ HTTP/1.1" 200 16778
+WARNING 2025-08-24 19:50:18,657 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:18,665 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:18,672 basehttp 21156 25280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:22,097 basehttp 21156 25280 "GET /admin/main/profile/fc798ccf-b9c9-49be-ba2a-a1070832544d/change/ HTTP/1.1" 200 18491
+WARNING 2025-08-24 19:50:22,153 log 21156 25280 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:22,154 basehttp 21156 25280 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:22,161 basehttp 21156 4020 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-08-24 19:50:22,164 basehttp 21156 7364 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:22,186 basehttp 21156 9756 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-08-24 19:50:22,305 basehttp 21156 7364 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-08-24 19:50:22,307 basehttp 21156 9756 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-08-24 19:50:41,011 basehttp 21156 9756 "GET /admin/main/profile/ HTTP/1.1" 200 16778
+WARNING 2025-08-24 19:50:41,064 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:41,064 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:45,288 basehttp 21156 9756 "GET /admin/main/profile/fc798ccf-b9c9-49be-ba2a-a1070832544d/change/ HTTP/1.1" 200 18491
+WARNING 2025-08-24 19:50:45,339 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:45,343 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:45,352 basehttp 21156 7364 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:52,206 basehttp 21156 7364 "GET /admin/main/profile/ HTTP/1.1" 200 16778
+WARNING 2025-08-24 19:50:52,262 log 21156 7364 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:52,264 basehttp 21156 7364 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:56,559 basehttp 21156 7364 "GET /admin/main/useractivity/ HTTP/1.1" 200 14077
+WARNING 2025-08-24 19:50:56,612 log 21156 7364 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:56,613 basehttp 21156 7364 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:56,621 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:50:58,755 basehttp 21156 9756 "GET /admin/main/wellnessgoal/ HTTP/1.1" 200 13847
+WARNING 2025-08-24 19:50:58,798 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:50:58,802 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:50:58,812 basehttp 21156 7364 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:51:01,205 basehttp 21156 7364 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:51:01,260 log 21156 7364 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:01,263 basehttp 21156 7364 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:01,271 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:51:10,054 basehttp 21156 9756 "POST /admin/logout/ HTTP/1.1" 200 3567
+WARNING 2025-08-24 19:51:10,116 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:10,116 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:12,290 basehttp 21156 9756 "GET /admin/main/message/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:51:12,303 basehttp 21156 9756 "GET /admin/login/?next=/admin/main/message/ HTTP/1.1" 200 4198
+WARNING 2025-08-24 19:51:12,346 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:12,346 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:17,520 basehttp 21156 9756 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 19:51:17,537 basehttp 21156 9756 "GET /auth/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 19:51:17,627 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-24 19:51:17,633 basehttp 21156 7364 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 19:51:17,634 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+WARNING 2025-08-24 19:51:18,010 log 21156 9756 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:51:18,016 basehttp 21156 9756 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:51:27,004 user_service 21156 9756 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 19:51:27,233 basehttp 21156 9756 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:51:27,312 basehttp 21156 9756 "GET / HTTP/1.1" 200 16662
+WARNING 2025-08-24 19:51:27,425 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:27,429 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:27,956 views 21156 9756 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 19:51:27,969 views 21156 9756 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 19:51:27,974 basehttp 21156 9756 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 19:51:28,025 basehttp 21156 7364 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 19:51:28,030 basehttp 21156 9756 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 19:51:28,030 views 21156 4020 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 19:51:28,040 views 21156 4020 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 19:51:28,046 basehttp 21156 4020 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+INFO 2025-08-24 19:51:30,943 consumers 22648 20624 User  connected to chat room chat_5_None
+ERROR 2025-08-24 19:51:38,281 consumers 22648 22168 User not found: User matching query does not exist.
+ERROR 2025-08-24 19:51:38,289 consumers 22648 20624 Error processing WebSocket message: User matching query does not exist.
+INFO 2025-08-24 19:51:40,942 basehttp 21156 4020 "POST /logout/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:51:40,956 basehttp 21156 4020 "GET /auth/ HTTP/1.1" 200 5088
+WARNING 2025-08-24 19:51:41,053 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:41,056 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:41,322 consumers 22648 20624 User  disconnected from chat_5_None
+WARNING 2025-08-24 19:51:41,396 log 21156 4020 Not Found: /auth/api/chat
+WARNING 2025-08-24 19:51:41,398 basehttp 21156 4020 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 19:51:48,311 basehttp 21156 4020 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:51:48,346 basehttp 21156 4020 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4172
+WARNING 2025-08-24 19:51:48,464 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:51:48,470 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:51:59,983 basehttp 21156 4020 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-24 19:52:00,040 basehttp 21156 4020 "GET /admin/ HTTP/1.1" 200 11420
+WARNING 2025-08-24 19:52:00,131 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:00,131 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:01,949 basehttp 21156 4020 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:52:02,010 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:02,014 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:02,023 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:52:12,820 basehttp 21156 9756 "GET /admin/main/message/?sender__exact=user HTTP/1.1" 200 34563
+WARNING 2025-08-24 19:52:12,885 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:12,887 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:12,896 basehttp 21156 4020 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:52:24,443 basehttp 21156 4020 "GET /admin/main/message/?q=raja+jiii&sender__exact=user HTTP/1.1" 200 14666
+WARNING 2025-08-24 19:52:24,503 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:24,513 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:24,523 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:52:26,495 basehttp 21156 9756 "GET /admin/main/message/?q=raja+jiii&sender__exact=user HTTP/1.1" 200 14666
+WARNING 2025-08-24 19:52:26,562 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:26,567 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:26,578 basehttp 21156 4020 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:52:31,656 basehttp 21156 4020 "GET /admin/main/message/?q=&sender__exact=user HTTP/1.1" 200 34881
+WARNING 2025-08-24 19:52:31,709 log 21156 4020 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:31,711 basehttp 21156 4020 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:31,719 basehttp 21156 9756 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:52:58,810 basehttp 21156 9756 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:52:58,869 log 21156 9756 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:52:58,873 basehttp 21156 9756 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:52:58,883 basehttp 21156 7364 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-24 19:52:58,891 basehttp 21156 4020 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:53:26,225 basehttp 21156 2780 "GET /admin/main/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/change/ HTTP/1.1" 200 18302
+WARNING 2025-08-24 19:53:26,274 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:26,274 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:26,288 basehttp 21156 2780 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:53:34,513 basehttp 21156 2780 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:53:34,592 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:34,614 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:43,550 basehttp 21156 2780 "GET /admin/main/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/change/ HTTP/1.1" 200 18302
+WARNING 2025-08-24 19:53:43,623 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:43,631 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:43,651 basehttp 21156 18032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:53:50,259 basehttp 21156 18032 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:53:50,330 log 21156 18032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:50,332 basehttp 21156 18032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:52,349 basehttp 21156 18032 "GET /admin/main/conversation/e28a261e-cdc5-43b5-983d-2f8398a6e2ae/change/ HTTP/1.1" 200 18295
+WARNING 2025-08-24 19:53:52,401 log 21156 18032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:52,404 basehttp 21156 18032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:52,412 basehttp 21156 2780 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:53:55,601 basehttp 21156 2780 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:53:55,671 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:55,675 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:56,693 basehttp 21156 2780 "GET /admin/main/conversation/bd183860-e0f7-42f5-8e6f-97f6dec7e78a/change/ HTTP/1.1" 200 18302
+WARNING 2025-08-24 19:53:56,756 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:56,764 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:53:56,781 basehttp 21156 18032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:53:59,010 basehttp 21156 18032 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:53:59,065 log 21156 18032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:53:59,068 basehttp 21156 18032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:54:01,973 basehttp 21156 18032 "GET /admin/main/conversation/c8846974-3d32-4c00-af77-869a5044f862/change/ HTTP/1.1" 200 18305
+WARNING 2025-08-24 19:54:02,036 log 21156 18032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:54:02,048 basehttp 21156 18032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:54:02,057 basehttp 21156 2780 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:54:05,052 basehttp 21156 2780 "GET /admin/main/conversation/ HTTP/1.1" 200 18448
+WARNING 2025-08-24 19:54:05,108 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:54:05,112 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:54:07,918 basehttp 21156 2780 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:54:07,980 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:54:07,987 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:54:08,001 basehttp 21156 18032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:54:11,184 basehttp 21156 18032 "GET /admin/main/message/380b104b-658e-47e6-a275-7ffb64a094b6/change/ HTTP/1.1" 200 19117
+WARNING 2025-08-24 19:54:11,246 log 21156 18032 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:54:11,253 basehttp 21156 18032 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 19:54:11,261 basehttp 21156 2780 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 19:54:18,268 basehttp 21156 2780 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 19:54:18,347 log 21156 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 19:54:18,349 basehttp 21156 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:03:59,788 autoreload 21156 17816 F:\python django chatbot app\mindEase\main\urls.py changed, reloading.
+INFO 2025-08-24 20:04:07,589 autoreload 13656 19868 Watching for file changes with StatReloader
+INFO 2025-08-24 20:05:04,000 autoreload 13656 19868 F:\python django chatbot app\mindEase\main\views.py changed, reloading.
+INFO 2025-08-24 20:05:06,426 autoreload 15408 25028 Watching for file changes with StatReloader
+INFO 2025-08-24 20:05:26,543 autoreload 15408 25028 F:\python django chatbot app\mindEase\main\views.py changed, reloading.
+INFO 2025-08-24 20:05:28,644 autoreload 16880 23180 Watching for file changes with StatReloader
+INFO 2025-08-24 20:05:52,373 basehttp 16880 14384 "GET /admin/main/message/ HTTP/1.1" 200 55919
+WARNING 2025-08-24 20:05:52,428 log 16880 14384 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 20:05:52,434 basehttp 16880 14384 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:05:52,452 basehttp 16880 6128 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-24 20:05:54,946 basehttp 16880 6128 "POST /admin/logout/ HTTP/1.1" 200 3567
+WARNING 2025-08-24 20:05:55,028 log 16880 6128 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 20:05:55,028 basehttp 16880 6128 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:05:56,568 basehttp 16880 6128 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-24 20:05:56,597 basehttp 16880 6128 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4172
+WARNING 2025-08-24 20:05:56,644 log 16880 6128 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 20:05:56,644 basehttp 16880 6128 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:06:00,861 basehttp 16880 6128 "GET / HTTP/1.1" 302 0
+INFO 2025-08-24 20:06:00,892 basehttp 16880 6128 "GET /auth/ HTTP/1.1" 200 4678
+WARNING 2025-08-24 20:06:00,956 log 16880 6128 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 20:06:00,967 basehttp 16880 6128 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:06:01,005 basehttp 16880 6128 "GET /static/js/chatbot.js HTTP/1.1" 304 0
+WARNING 2025-08-24 20:06:01,386 log 16880 6128 Not Found: /auth/api/chat
+WARNING 2025-08-24 20:06:01,393 basehttp 16880 6128 "GET /auth/api/chat HTTP/1.1" 404 4875
+INFO 2025-08-24 20:06:11,637 user_service 16880 6128 User mark@gmail.com authenticated successfully
+INFO 2025-08-24 20:06:12,009 basehttp 16880 6128 "POST /auth/ HTTP/1.1" 302 0
+INFO 2025-08-24 20:06:12,056 basehttp 16880 6128 "GET / HTTP/1.1" 200 17229
+WARNING 2025-08-24 20:06:12,155 log 16880 6128 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-24 20:06:12,162 basehttp 16880 6128 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4980
+INFO 2025-08-24 20:06:12,751 views 16880 6128 Chat GET request from user: mark@gmail.com
+INFO 2025-08-24 20:06:12,760 views 16880 6128 Retrieved conversation: 726c9fa4-68c7-4531-a681-1601a39b805a with 49 messages
+INFO 2025-08-24 20:06:12,762 basehttp 16880 6128 "GET /api/chat HTTP/1.1" 200 591
+INFO 2025-08-24 20:06:12,800 basehttp 16880 14384 "GET /api/doctors/ HTTP/1.1" 200 146
+INFO 2025-08-24 20:06:12,800 basehttp 16880 6128 "GET /api/dashboard/ HTTP/1.1" 200 258
+INFO 2025-08-24 20:06:12,811 views 16880 14384 Getting conversation 726c9fa4-68c7-4531-a681-1601a39b805a for user: mark@gmail.com
+INFO 2025-08-24 20:06:12,831 views 16880 14384 Retrieved 49 messages for conversation 726c9fa4-68c7-4531-a681-1601a39b805a
+INFO 2025-08-24 20:06:12,831 basehttp 16880 14384 "GET /api/conversation/726c9fa4-68c7-4531-a681-1601a39b805a/ HTTP/1.1" 200 20081
+WARNING 2025-08-24 20:06:16,160 log 16880 14384 Not Found: /api/chat_history/5/
+INFO 2025-08-24 20:06:16,160 consumers 23504 13168 User  connected to chat room chat_5_None
+WARNING 2025-08-24 20:06:16,160 basehttp 16880 14384 "GET /api/chat_history/5/ HTTP/1.1" 404 4893
+ERROR 2025-08-24 20:06:17,492 consumers 23504 11336 User not found: User matching query does not exist.
+ERROR 2025-08-24 20:06:17,492 consumers 23504 13168 Error processing WebSocket message: User matching query does not exist.

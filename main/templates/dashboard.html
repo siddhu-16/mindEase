@@ -1,0 +1,87 @@
+
+<section id="dashboard-section" class="hidden bg-white rounded-xl shadow-lg overflow-hidden py-10 px-6 mt-10 mx-auto max-w-6xl">
+  <h2 class="text-3xl font-bold mb-8 text-cyan-700 text-center">Your Dashboard</h2>
+
+  <div class="w-[800px] h-[400px]">
+    <canvas id="moodChart" class="w-full h-full"></canvas>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  loadMoodChart();
+});
+
+function loadMoodChart() {
+  fetch('/api/dashboard/')
+    .then(response => {
+      const contentType = response.headers.get("content-type");
+      if (!contentType || !contentType.includes("application/json")) {
+        throw new Error("Non-JSON response — possibly a redirect to login");
+      }
+      return response.json();
+    })
+    .then(data => {
+      if (!data.mood_data || data.mood_data.length === 0) {
+        console.warn("No mood data available");
+        return;
+      }
+
+      console.log("Fetched data:", data);
+
+      const labels = data.mood_data.map(entry => entry.day);
+      const scores = data.mood_data.map(entry => entry.average);
+
+      const canvasId = 'moodChart';
+      const existingChart = Chart.getChart(canvasId);  
+      if (existingChart) {
+        console.log("Destroying previous chart instance");
+        existingChart.destroy();
+      }
+
+      const ctx = document.getElementById(canvasId).getContext('2d');
+      new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'Average Stress Level (per day)',
+            data: scores,
+            fill: true,
+            borderColor: 'rgb(14, 165, 233)',
+            backgroundColor: 'rgba(14, 165, 233, 0.1)',
+            tension: 0.4,
+            pointBackgroundColor: 'rgb(14, 165, 233)'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              labels: { color: '#0f172a' }
+            }
+          },
+          scales: {
+            y: {
+              min: 0,
+              max: 100,
+              title: { display: true, text: 'Stress Level' }
+            },
+            x: {
+              title: { display: true, text: 'Day of Week' }
+            }
+          }
+        }
+      });
+    })
+    .catch(error => {
+      console.error("Failed to fetch or render mood data:", error);
+    });
+}
+</script>
+
+
+
+
